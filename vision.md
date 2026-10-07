@@ -35,32 +35,32 @@ The system should allow users to:
 # 4. What is the proposed scenario (algorithm) for solving the problem using the software?
 The system is expected to work as follows:
 
-Step 1 - Define the learning goal
+### Step 1 - Define the learning goal
 The user creates a project or learning folder and specifies what they want to master.
 
-Step 2 - Add learning materials
+### Step 2 - Add learning materials
 The user uploads their own materials, such as articles, documents, notes, presentations, and other sources of information.
 
-Step 3 - AI analysis of the materials
+### Step 3 - AI analysis of the materials
 The AI analyzes the uploaded information, identifies the key concepts and relationships between them, and structures the material into relevant topics.
 
-Step 4 - Personalize the learning experience
+### Step 4 - Personalize the learning experience
 The user selects and configures their preferred learning format. The same material can be presented as text, audio narration, video, subtitles, or a combination of several formats.
 For example, a user uploads an English-language article, after which the system can provide:
 Article -> AI-generated narration + subtitles
 or 
 Article -> AI explanation + video + narration + subtitles
 
-Step 5 - Learning with the AI tutor
+### Step 5 - Learning with the AI tutor
 The central AI interacts with the user by explaining topics, asking questions, providing examples, and checking their answers.
 
-Step 6 - Assess knowledge acquisition
+### Step 6 - Assess knowledge acquisition
 The system analyzes the results of the user's interactions with the AI and determines which topics have already been mastered, which have been partially understood, and which require additional work.
 
-Step 7 - Adapt further learning
+### Step 7 - Adapt further learning
 Based on the results, the AI recommends what the user should study next, which topics should be reviewed, and which format should be used to present the material.
 
-Step 8 - Visualize progress
+### Step 8 - Visualize progress
 The interface shows the learning structure on one side and the user's current progress on the other:
 • what has already been learned;
 • what is currently being studied;
