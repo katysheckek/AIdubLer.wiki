@@ -1,7 +1,11 @@
 # 1. What problem are we solving?
+
   People perceive and process information in different ways. Traditional educational platforms usually offer the same learning format to all users, which can make it difficult for a person to effectively understand and retain the material if the chosen format does not match their individual needs and preferences.
+
   Our project addresses the challenge of personalized and multimodal learning. We are creating an environment with an AI tutor that adapts the learning process to each individual user and allows them to work with information in different formats, including text, audio, video, subtitles, and interactive dialogue.
+
   Additionally, the system addresses the problem of lack of transparency in learning progress. Users should be able to understand at any moment what they have already mastered, what they still need to learn, and which topics require additional practice.
+
 # 2. Why does this problem need to be solved?
 The amount of information people need to learn is constantly increasing, while people use different ways of perceiving and processing information. A format that is convenient and effective for one person may be inconvenient or less effective for another.
 Furthermore, many existing educational services primarily provide users with learning content but do not adapt the learning process itself to the individual learner. Users may also find it difficult to objectively evaluate their progress and identify specific gaps in their knowledge.
