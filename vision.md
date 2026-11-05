@@ -1,87 +1,161 @@
-# 1. What problem are we solving?
+# Vision
 
-  People perceive and process information in different ways. Traditional educational platforms usually offer the same learning format to all users, which can make it difficult for a person to effectively understand and retain the material if the chosen format does not match their individual needs and preferences.
+## 1. What problem are we solving?
 
-  Our project addresses the challenge of personalized and multimodal learning. We are creating an environment with an AI tutor that adapts the learning process to each individual user and allows them to work with information in different formats, including text, audio, video, subtitles, and interactive dialogue.
+People interact with and process information differently depending on their needs, goals, and circumstances. Traditional educational platforms often provide content in a fixed format, which may not be equally convenient or effective for every user in every situation.
 
-  Additionally, the system addresses the problem of lack of transparency in learning progress. Users should be able to understand at any moment what they have already mastered, what they still need to learn, and which topics require additional practice.
+For example, the same person may prefer reading a detailed explanation when studying at home, listening to an audio explanation while commuting, or using a short visual summary when reviewing a topic. The most convenient format can change depending on the context, available time, and learning environment.
 
-# 2. Why does this problem need to be solved?
+Our project addresses this problem by creating an AI-powered learning environment that adapts the learning process to individual user needs. The platform allows users to upload their own learning materials, explore them with an AI tutor, practice newly acquired knowledge, and track their progress.
 
-The amount of information people need to learn is constantly increasing, while people use different ways of perceiving and processing information. A format that is convenient and effective for one person may be inconvenient or less effective for another.
+Another problem is the lack of transparency in learning progress. Users often have difficulty identifying which topics they understand, which require additional practice, and what they should study next.
 
-Furthermore, many existing educational services primarily provide users with learning content but do not adapt the learning process itself to the individual learner. Users may also find it difficult to objectively evaluate their progress and identify specific gaps in their knowledge.
+## 2. Why does this problem need to be solved?
 
-An AI tutor can make learning more personalized, accessible, understandable, and engaging by adapting both the way information is presented and the learning tasks to the user's current needs.
+The amount of information people need to process is constantly increasing. However, existing educational platforms often focus on delivering content rather than adapting the learning process to the user's current needs and circumstances.
 
-# 3. What is the goal of solving this problem?
+A single learning format may not be convenient in every situation. Users may need different ways of interacting with the same information depending on their environment, available time, and personal preferences.
 
-The main goal is **to create a system that adapts** not only the content but also the learning process itself **to each individual user**.
+Furthermore, learners need more than access to educational materials. They need guidance, opportunities to practice, feedback, and a clear understanding of their progress.
 
-The system should allow users to:
+An AI tutor can help address these challenges by explaining learning materials, generating practice questions, providing feedback, identifying knowledge gaps, and recommending what to study next.
 
-• organize topics into projects and folders;
-• upload their own learning materials;
-• analyze and structure uploaded information;
-• explain material in different formats;
-• transform information into text, audio, video, and subtitles;
-• interact with an AI tutor through dialogue;
-• generate questions to reinforce the material;
-• identify knowledge gaps;
-• track learning progress;
-• clearly visualize what has already been mastered and what remains to be learned;
-• customize their preferred learning format.
+## 3. What is the goal of solving this problem?
 
-# 4. What is the proposed scenario (algorithm) for solving the problem using the software?
-The system is expected to work as follows:
+The main goal is to create an AI-powered educational platform that adapts the learning process to the user's needs and current circumstances.
 
-### Step 1 - Define the learning goal
-The user creates a project or learning folder and specifies what they want to master.
+The first version (MVP) will focus on the following functionality:
 
-### Step 2 - Add learning materials
-The user uploads their own materials, such as articles, documents, notes, presentations, and other sources of information.
+- Creating and organizing learning projects and folders.
+- Uploading personal learning materials.
+- Analyzing and structuring uploaded information.
+- Generating text-based explanations of learning materials.
+- Interacting with an AI tutor through text dialogue.
+- Generating questions and interactive tests to reinforce knowledge.
+- Evaluating user answers and providing feedback.
+- Identifying topics that require additional practice.
+- Tracking and visualizing learning progress.
+- Recommending further learning activities based on the user's results.
 
-### Step 3 - AI analysis of the materials
-The AI analyzes the uploaded information, identifies the key concepts and relationships between them, and structures the material into relevant topics.
+The platform is designed to support different ways of interacting with the same learning content. Additional content formats may be introduced in future versions.
 
-### Step 4 - Personalize the learning experience
-The user selects and configures their preferred learning format. The same material can be presented as text, audio narration, video, subtitles, or a combination of several formats.
-For example, a user uploads an English-language article, after which the system can provide:
-Article -> AI-generated narration + subtitles
-or 
-Article -> AI explanation + video + narration + subtitles
+## 4. What is the proposed scenario (algorithm) for solving the problem using the software?
 
-### Step 5 - Learning with the AI tutor
-The central AI interacts with the user by explaining topics, asking questions, providing examples, and checking their answers.
+The first version of the system is expected to work as follows:
 
-### Step 6 - Assess knowledge acquisition
-The system analyzes the results of the user's interactions with the AI and determines which topics have already been mastered, which have been partially understood, and which require additional work.
+### Step 1. Define the learning goal
 
-### Step 7 - Adapt further learning
-Based on the results, the AI recommends what the user should study next, which topics should be reviewed, and which format should be used to present the material.
+The user creates a project or learning folder and specifies the topic or subject they want to study.
 
-### Step 8 - Visualize progress
-The interface shows the learning structure on one side and the user's current progress on the other:
-• what has already been learned;
-• what is currently being studied;
-• what remains to be learned;
-• which topics require revision;
-• how close the user is to achieving their learning goal.
+### Step 2. Add learning materials
+
+The user uploads their own materials, such as articles, documents, notes, and presentations.
+
+### Step 3. AI analysis of the materials
+
+The AI analyzes the uploaded information, identifies key concepts and relationships, and organizes the material into relevant topics.
+
+### Step 4. Explore the material
+
+The user studies the structured material through text-based explanations generated by the AI. They can request clarification, examples, and additional explanations.
+
+### Step 5. Learn with the AI tutor
+
+The user interacts with the AI tutor through dialogue. The tutor answers questions, explains difficult concepts, provides examples, and helps the user understand the material.
+
+### Step 6. Practice and assess knowledge
+
+The system generates questions and interactive tests. It evaluates the user's answers, provides feedback, and identifies topics that require further attention.
+
+### Step 7. Adapt further learning
+
+Based on the user's answers and learning activity, the system recommends topics to review, additional exercises, and suitable next steps.
+
+### Step 8. Visualize progress
+
+The interface displays the learning structure and the user's progress, including:
+
+- Topics that have already been mastered.
+- Topics currently being studied.
+- Topics that require additional practice.
+- Results of completed exercises and tests.
+- Overall progress towards the learning goal.
 
 This creates a continuous learning cycle:
-Goal -> Materials -> AI Analysis -> Personalized Learning -> Practice -> Assessment -> Progress Analysis -> Adaptation -> Further Learning
 
-# 5. What is the expected result of the project?
+**Goal -> Materials -> AI Analysis -> Learning -> Practice -> Assessment -> Progress Analysis -> Further Learning**
 
-The expected result of the project is a functional prototype of an intelligent adaptive educational platform that combines an AI tutor, multimodal content delivery, personalized learning, and progress visualization.
+## 5. What is the expected result of the project?
 
-As a result, the user will be able to:
+The expected result is a functional prototype of an AI-powered adaptive educational platform.
 
-• upload learning materials;
-• interact with an AI tutor;
-• study the same information in different formats;complete interactive tests to check their understanding of the material;
-• receive feedback;identify gaps in their knowledge;
-• track their learning progress.Final Project Concept
+In the first version, users will be able to:
 
-The project aims to create an educational environment for people with different ways of perceiving and processing information, where AI does not simply provide learning materials but acts as a personal tutor with an individualized approach. 
-The AI helps users understand information in a way that is most convenient for them, trains and reinforces their acquired knowledge, and adapts the further learning process based on their progress.
+- Create and organize learning projects.
+- Upload their own educational materials.
+- Receive structured information and AI-generated explanations.
+- Interact with an AI tutor through text dialogue.
+- Complete interactive tests and practice exercises.
+- Receive feedback on their answers.
+- Identify gaps in their knowledge.
+- Track and visualize their learning progress.
+- Receive recommendations for further study.
+
+The prototype will demonstrate how AI can support the entire learning process, from analyzing educational materials to assessing knowledge and recommending further activities.
+
+
+
+
+
+
+## 6. Risks and limitations
+
+The project involves several risks that may affect the quality and usability of the platform.
+
+### AI-generated inaccuracies
+
+The AI model may generate incorrect information, misunderstand uploaded materials, or produce explanations that contain fabricated facts. This may negatively affect the quality of learning.
+
+**Mitigation:** Use uploaded materials as the primary context for AI-generated answers, provide references to source materials where possible, and clearly communicate that AI-generated content may require verification.
+
+### Response time
+
+Analyzing large documents and generating detailed explanations may take considerable time. Slow responses can negatively affect the learning experience.
+
+**Mitigation:** Limit the size of uploaded materials, optimize prompts and processing pipelines, and provide clear loading states and feedback to users.
+
+### API costs
+
+The platform depends on external AI services, and frequent requests, large input documents, and long conversations may increase operating costs.
+
+**Mitigation:** Monitor API usage, optimize context size, limit unnecessary requests, and consider usage limits for individual users.
+
+### Quality of knowledge assessment
+
+AI-generated questions and automated answer evaluation may not always accurately reflect the user's actual understanding.
+
+**Mitigation:** Use structured questions and clear evaluation criteria, and treat AI assessment as an approximate indicator rather than an absolute measure of knowledge.
+
+## 7. What is explicitly out of scope for the first version?
+
+To keep the MVP achievable, the following features are not included in the first release:
+
+- Automatic generation of audio narrations.
+- Automatic generation of educational videos.
+- Automatic generation and synchronization of subtitles.
+- Real-time voice conversations with the AI tutor.
+- Advanced multimodal learning experiences.
+- Native mobile applications.
+- Social learning features, such as groups, communities, and shared courses.
+- Complex integrations with external educational platforms.
+- Fully automated personalized learning paths based on long-term behavioral analysis.
+
+These features may be considered for future development depending on project progress, available resources, and user feedback.
+
+## Final Project Concept
+
+The project aims to create an AI-powered educational environment where users can study their own materials with the help of a personal AI tutor.
+
+Instead of simply providing educational content, the platform supports the complete learning process: organizing materials, explaining concepts, practicing knowledge, evaluating results, identifying gaps, and tracking progress.
+
+The first version focuses on a practical text-based learning experience. Future versions may expand the platform with additional content formats, including audio, video, and subtitles.
