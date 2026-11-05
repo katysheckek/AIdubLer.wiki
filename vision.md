@@ -103,11 +103,6 @@ In the first version, users will be able to:
 
 The prototype will demonstrate how AI can support the entire learning process, from analyzing educational materials to assessing knowledge and recommending further activities.
 
-
-
-
-
-
 ## 6. Risks and limitations
 
 The project involves several risks that may affect the quality and usability of the platform.
@@ -138,16 +133,15 @@ AI-generated questions and automated answer evaluation may not always accurately
 
 ## 7. What is explicitly out of scope for the first version?
 
-To keep the MVP achievable, the following features are not included in the first release:
+To keep the MVP achievable, the following features are not included in the first version:
 
 - Automatic generation of audio narrations.
 - Automatic generation of educational videos.
 - Automatic generation and synchronization of subtitles.
 - Real-time voice conversations with the AI tutor.
+- Comprehensive system for assessing user knowledge.
 - Advanced multimodal learning experiences.
 - Native mobile applications.
-- Social learning features, such as groups, communities, and shared courses.
-- Complex integrations with external educational platforms.
 - Fully automated personalized learning paths based on long-term behavioral analysis.
 
 These features may be considered for future development depending on project progress, available resources, and user feedback.
